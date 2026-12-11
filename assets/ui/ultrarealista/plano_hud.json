@@ -1,0 +1,31 @@
+{
+  "unidades": "px CSS; origen arriba a la izquierda; coordenadas medidas sobre el HUD actual y controles visuales objetivo",
+  "estilo": "Ilustración 3D fotorrealista cinematográfica, objetos recortados con alfa, carbón/acero/ámbar",
+  "icono": { "archivo_px": [512, 512], "uso_css": [40, 40], "alfa": true, "object_fit": "contain" },
+  "boton": { "objetivo_css": [44, 44], "margen_icono": 2, "separacion": 5 },
+  "escritorio": {
+    "viewport": [1920, 1080],
+    "margen": 28,
+    "acciones": { "ancla": "abajo-derecha", "caja": [1701, 1008, 191, 44], "botones": 4, "orden_actual": ["vista", "tableta", "radio", "utiles"] },
+    "pausa": [1848, 28, 44, 44],
+    "minimapa": [28, 926, 126, 126],
+    "dialogo": { "centro_x": 960, "ancho_max": 620, "margen_inferior": 112 }
+  },
+  "movil": {
+    "viewport": [390, 844],
+    "margen": 12,
+    "acciones": { "ancla": "abajo-derecha", "caja": [187, 788, 191, 44], "botones": 4, "separacion": 5 },
+    "pausa": [334, 12, 44, 44],
+    "minimapa": [12, 681, 98, 98],
+    "dialogo": { "centro_x": 195, "ancho_max": 366, "margen_inferior": 185 }
+  },
+  "assets": {
+    "tableta": { "archivo": "tablet.png", "uso": "abrir la tableta de obra" },
+    "medicion": { "archivo": "regla.png", "uso": "medir" },
+    "fotografia": { "archivo": "camara.png", "uso": "cámara y evidencia" },
+    "clima": { "archivo": "clima.png", "uso": "estado meteorológico visible" },
+    "opciones": { "archivo": "ajustes.png", "uso": "ajustes" },
+    "inicio": { "archivo": "pantalla_inicio.png", "uso": "fondo de menú, 1920 × 1080, cover, sin texto" }
+  },
+  "seguridad_visual": "No cubrir avatar, maquinaria, zonas de interacción ni avisos del mundo; respetar env(safe-area-inset-*) en móviles."
+}

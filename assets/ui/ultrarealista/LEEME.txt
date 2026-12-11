@@ -1,0 +1,21 @@
+ASSETS HUD ULTRARREALISTAS — OBRA
+
+Este paquete sustituye los pictogramas de contorno por ilustraciones 3D fotorrealistas originales.
+
+Contenido
+- tablet.png: tableta de obra con plano visual.
+- regla.png: regla métrica plegable.
+- camara.png: cámara de inspección.
+- clima.png: sol, nube, lluvia y viento; no es un aparato meteorológico.
+- ajustes.png: engranaje metálico reconocible; no es una caja de mandos.
+- pantalla_inicio.png: fondo cinematográfico 16:9 sin textos ni interfaz.
+- plano_hud.json: tamaño de botones, iconos y anclajes calculados para escritorio y móvil.
+- PREVIEW.png: hoja de muestra; los PNG individuales mantienen alfa transparente.
+
+Uso recomendado
+- Botón interactivo: 44 × 44 px CSS, mantiene el objetivo táctil.
+- Imagen: 40 × 40 px CSS, centrada con 2 px de margen; object-fit: contain.
+- No apliques fondos a los PNG de icono: tienen transparencia real.
+- Pantalla de inicio: 1920 × 1080; usar cover y mantener libre el cielo superior izquierdo para la composición del menú.
+
+Los nombres accesibles de los botones deben seguir en aria-label/title para lectores de pantalla aunque la interfaz visible use solo iconos.

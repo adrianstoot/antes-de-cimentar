@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Cpath d='M12 40h40v6H12zM16 38c0-11 7-20 16-20s16 9 16 20H16z' fill='%23f59e0b'/%3E%3C/svg%3E" />
+    <title>ANTES DE CIMENTAR · Peñíscola</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-BO_uHh_k.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CGoINT4M.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+
+      <!-- Pantalla de inicio cinematográfica PC (estilo GTA VI / Persona 5 elegante sobre pantalla_inicio.png) -->
+      <div id="loading-screen" class="cinema-title-screen">
+        <div class="cinema-hero-bg">
+          <img
+            class="cinema-hero-img"
+            src="./assets/ui/ultrarealista/pantalla_inicio.png"
+            alt=""
+            draggable="false"
+          />
+        </div>
+        <div class="cinema-vignette"></div>
+
+        <aside class="cinema-menu-dock">
+          <div class="cinema-kicker">
+            <span class="kicker-slash"></span>
+            <span>PEÑÍSCOLA · CENTRO DE SALUD</span>
+          </div>
+
+          <h1 class="cinema-logo">
+            <span class="logo-top">ANTES DE</span>
+            <span class="logo-main">CIMENTAR</span>
+          </h1>
+
+          <div class="cinema-loader-block" id="loading-progress-block">
+            <div class="loading-progress-wrap">
+              <div class="loading-progress-bar" id="loading-bar"></div>
+            </div>
+            <div class="loading-status" id="loading-status">Cargando Peñíscola 4K…</div>
+          </div>
+
+          <div class="cinema-start-panel" id="start-panel" style="display: none;">
+            <div class="cinema-actions">
+              <button id="btn-start-new" class="p5-cta-primary">
+                <span class="cta-index">01</span>
+                <span class="cta-label">INICIAR OBRA</span>
+                <span class="cta-arrow">▸</span>
+              </button>
+              <button id="btn-continue-save" class="p5-cta-secondary" style="display: none;">
+                <span class="cta-index">02</span>
+                <span class="cta-label" id="continue-label">CONTINUAR HITO</span>
+                <span class="cta-arrow">▸</span>
+              </button>
+            </div>
+
+            <div class="cinema-config-strip">
+              <div class="cinema-seg-group" role="radiogroup" aria-label="Modo de simulación">
+                <label class="cinema-pill">
+                  <input type="radio" name="gameMode" value="learning" checked />
+                  <span>Aprendizaje</span>
+                </label>
+                <label class="cinema-pill">
+                  <input type="radio" name="gameMode" value="coordination" />
+                  <span>Coordinación</span>
+                </label>
+              </div>
+
+              <select id="seed-select" class="cinema-select" aria-label="Escenario">
+                <option value="standard" selected>Estándar · Servicio enterrado</option>
+                <option value="rain">Marjal · Lluvia y freático</option>
+                <option value="traffic">Urbano · Bloqueo en Ullal</option>
+              </select>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Capas de UI en vivo (sin texto fijo en campo) -->
+      <div id="hud-root"></div>
+      <div id="dialogue-root"></div>
+      <div id="tablet-root"></div>
+      <div id="pause-root"></div>
+      <div id="photo-flash"></div>
+    </div>
+  </body>
+</html>

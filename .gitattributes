@@ -1,0 +1,12 @@
+﻿* text=auto eol=lf
+*.glb binary
+*.gltf binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.hdr binary
+*.wasm binary
+*.mp4 binary
+*.woff2 binary
+*.ico binary
